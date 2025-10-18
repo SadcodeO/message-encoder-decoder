@@ -1,0 +1,4 @@
+﻿  assignment 1 (data structures).cpp
+C:\Users\user\source\repos\assignment 1 (data structures)\assignment 1 (data structures)\assignment 1 (data structures).cpp(8,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\user\source\repos\assignment 1 (data structures)\assignment 1 (data structures)\assignment 1 (data structures).cpp(34,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  assignment 1 (data structures).vcxproj -> C:\Users\user\source\repos\assignment 1 (data structures)\x64\Debug\assignment 1 (data structures).exe
